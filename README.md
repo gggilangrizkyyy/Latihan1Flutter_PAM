@@ -13,9 +13,6 @@ Saat ini aplikasi menampilkan satu halaman detail tempat wisata, yaitu **Farm Ho
 ## Tangkapan Layar
 <img width="248" height="321" alt="image" src="https://github.com/user-attachments/assets/07c95bd7-93d1-45a3-a713-7cc8b863dbde" />
 
-
-> Tambahkan tangkapan layar aplikasi di sini untuk mempercantik README.
-
 ## Teknologi yang Digunakan
 
 - [Flutter](https://flutter.dev/)
