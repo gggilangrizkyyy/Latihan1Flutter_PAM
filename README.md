@@ -1,17 +1,80 @@
-# flutter_application_1
+# Wisata Bandung
 
-A new Flutter project.
+Aplikasi Flutter sederhana untuk menampilkan informasi detail tempat wisata di Bandung. Proyek ini dibuat sebagai latihan (PAM - Pemrograman Aplikasi Mobile) untuk mempelajari dasar-dasar layout pada Flutter.
 
-## Getting Started
+Saat ini aplikasi menampilkan satu halaman detail tempat wisata, yaitu **Farm House Lembang**.
 
-This project is a starting point for a Flutter application.
+## Fitur
 
-A few resources to get you started if this is your first Flutter project:
+- Halaman detail tempat wisata
+- Informasi jam operasional, harga tiket, dan hari buka
+- Deskripsi singkat tempat wisata
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Tangkapan Layar
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+> Tambahkan tangkapan layar aplikasi di sini untuk mempercantik README.
+
+## Teknologi yang Digunakan
+
+- [Flutter](https://flutter.dev/)
+- [Dart](https://dart.dev/)
+- [material_ui](https://pub.dev/packages/material_ui)
+
+## Prasyarat
+
+Pastikan perangkat Anda sudah terpasang:
+
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart SDK `^3.14.0` atau yang kompatibel)
+- Android Studio / VS Code dengan ekstensi Flutter
+- Emulator atau perangkat fisik (Android/iOS), atau browser Chrome untuk web
+
+## Memulai
+
+1. Clone repositori ini:
+
+   ```bash
+   git clone <url-repositori-anda>
+   cd flutter_application_1
+   ```
+
+2. Ambil dependensi:
+
+   ```bash
+   flutter pub get
+   ```
+
+3. Jalankan aplikasi:
+
+   ```bash
+   flutter run
+   ```
+
+## Struktur Proyek
+
+```
+lib/
+  └── main.dart   # Titik masuk aplikasi & halaman detail tempat wisata
+```
+
+## Build
+
+Membuat build rilis:
+
+```bash
+# Android (APK)
+flutter build apk
+
+# Web
+flutter build web
+
+# Windows
+flutter build windows
+```
+
+## Lisensi
+
+Proyek ini dibuat untuk keperluan pembelajaran.
+
+---
+
+Dibuat dengan ❤️ menggunakan Flutter.
