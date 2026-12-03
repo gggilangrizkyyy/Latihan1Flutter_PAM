@@ -1,4 +1,4 @@
-# Wisata Bandung
+# Latihan 1: Membuat Tampilan Detail Tempat Wisata
 
 Aplikasi Flutter sederhana untuk menampilkan informasi detail tempat wisata di Bandung. Proyek ini dibuat sebagai latihan (PAM - Pemrograman Aplikasi Mobile) untuk mempelajari dasar-dasar layout pada Flutter.
 
@@ -11,6 +11,8 @@ Saat ini aplikasi menampilkan satu halaman detail tempat wisata, yaitu **Farm Ho
 - Deskripsi singkat tempat wisata
 
 ## Tangkapan Layar
+<img width="248" height="321" alt="image" src="https://github.com/user-attachments/assets/07c95bd7-93d1-45a3-a713-7cc8b863dbde" />
+
 
 > Tambahkan tangkapan layar aplikasi di sini untuk mempercantik README.
 
